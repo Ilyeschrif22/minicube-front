@@ -10,7 +10,7 @@ const categories = [
 ];
 
 const staticProjects = [
-   {
+  {
     _id: "1",
     name: "Distributed Architecture Platform",
     description:
@@ -27,6 +27,7 @@ const staticProjects = [
     category: "Web Development",
     tags: ["MongoDB", "Express", "React", "Node.js", "JWT", "Google OAuth", "bcrypt"],
     thumbnail: "/images/mern-auth.png",
+    github: "https://github.com/Ilyeschrif22/mern-auth-system",
   },
   {
     _id: "7",
@@ -36,7 +37,21 @@ const staticProjects = [
     category: "Web Development",
     tags: ["React", "JavaScript", "CSS"],
     thumbnail: "/images/traveltunisia.png",
+    github: "https://github.com/Ilyeschrif22/travel-tunisia-vercel",
+    live: "https://traveltunisia.vercel.app/"
+
   },
+  {
+  _id: "14",
+  name: "COFISAC Tunisie Industrial Packaging Website",
+  description:
+    "Website for COFISAC Tunisie, leader in polypropylene woven bags production.",
+  category: "Web Development",
+  tags: ["React","Javascript", "HTML", "CSS"],
+  thumbnail: "/images/cofisac.png",
+  github: "https://github.com/Ilyeschrif22/cofisac",
+  live: "https://cofisactunisie.vercel.app/"
+},
   {
     _id: "8",
     name: "LinkPro",
@@ -45,15 +60,8 @@ const staticProjects = [
     category: "Web Development",
     tags: ["HTML", "Tailwind CSS"],
     thumbnail: "/images/Linkpro.png",
-  },
-  {
-    _id: "9",
-    name: "Note Taking App",
-    description:
-      "A simple and intuitive note-taking mobile application built with Kotlin for Android, featuring real-time sync and offline support.",
-    category: "Mobile Development",
-    tags: ["Kotlin", "Android"],
-    thumbnail: "/images/kotlin.webp",
+    github: "https://github.com/Ilyeschrif22/linkpro",
+    live: "https://linkpro-puce.vercel.app/index.html"
   },
   {
     _id: "10",
@@ -188,6 +196,22 @@ const Projects = () => {
                     ))}
                   </ul>
                 </div>
+
+                <div className="external-links">
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      <img className="github-icon" src="/icons/github.png" alt="github" />
+                    </a>
+                  )}
+
+                  {project.live && (
+                    <a href={project.live} target="_blank" rel="noreferrer">
+                      <img className="live-demo" src="/icons/external-link.png" alt="live demo" />
+                    </a>
+                  )}
+                </div>
+
+
               </div>
             </div>
           </div>

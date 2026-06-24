@@ -1,5 +1,3 @@
-/* about me section */
-
 .projects-header {
     display: flex;
     justify-content: space-between;
@@ -50,7 +48,7 @@
 
 .search-bar-search-icon img {
     height: 28px;
-    widht: 28px;
+    width: 28px;
 }
 
 .projects-categories {
@@ -63,65 +61,6 @@
 .both-categories {
     display: flex;
     gap: 20px;
-}
-
-.first-categorie {
-    height: 55px;
-    width: 280px;
-    background-color: var(--primary-color);
-    font-size: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.second-categorie {
-    height: 55px;
-    width: 280px;
-    border: 1px solid var(--primary-color);
-    color: var(--white);
-    font-size: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.third-categorie {
-    height: 55px;
-    width: 280px;
-    border: 1px solid var(--primary-color);
-    color: var(--white);
-    font-size: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.fourth-categorie {
-    height: 55px;
-    width: 180px;
-    border: 1px solid var(--primary-color);
-    color: var(--white);
-    font-size: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.fifth-categorie {
-    height: 55px;
-    width: 80px;
-    border: 1px solid var(--primary-color);
-    color: var(--white);
-    font-size: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
 }
 
 .category-item {
@@ -143,8 +82,6 @@
     border: none;
 }
 
-
-
 .card-container {
     max-width: var(--container-width);
     margin: 0 auto;
@@ -153,7 +90,7 @@
     gap: 20px;
     padding: 80px 0;
     justify-content: center;
-    align-items: start;
+    align-items: stretch;
 }
 
 .card {
@@ -162,11 +99,12 @@
     cursor: pointer;
     display: flex;
     flex-direction: column;
-    min-height: 440px;
     width: 100%;
     max-width: 400px;
     justify-self: center;
+    box-sizing: border-box;
     transition: transform 0.3s ease;
+    height: 100%;
 }
 
 .card:hover {
@@ -194,7 +132,7 @@
 }
 
 .card-content {
-    padding: 16px;
+    padding: 20px 30px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -226,11 +164,6 @@
     font-weight: 700;
     color: var(--dark-gray);
     margin-bottom: 8px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
     line-height: 1.3;
 }
 
@@ -248,11 +181,6 @@
     font-size: 14px;
     line-height: 1.45em;
     margin-bottom: 10px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
     flex-grow: 1;
 }
 
@@ -314,6 +242,21 @@
     white-space: nowrap;
 }
 
+.external-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 25px;
+    width: 100%;
+    gap: 20px;
+}
+
+.github-icon,
+.live-demo {
+    height: 24px;
+    width: 24px;
+}
+
 @media (max-width: 1200px) {
     .card-container {
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -328,15 +271,10 @@
 
     .card {
         max-width: 100%;
-        min-height: 500px;
     }
 
     .card-title {
         font-size: 22px;
-    }
-
-    .card-description {
-        -webkit-line-clamp: 3;
     }
 }
 
@@ -396,15 +334,5 @@
     .card-technologies li {
         font-size: 13px;
         padding: 8px 15px;
-    }
-
-    .first-categorie,
-    .second-categorie,
-    .third-categorie {
-        width: 95%;
-    }
-
-    .fifth-categorie {
-        width: 120px;
     }
 }
