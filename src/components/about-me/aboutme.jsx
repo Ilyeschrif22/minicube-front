@@ -1,30 +1,6 @@
+
 import React from "react";
 import "./styles.css";
-
-const experiences = [
-  {
-    date: "2025 — Present",
-    current: true,
-    title: "Software Engineering Student",
-    place: "Esprit Tunis · Tunis",
-    text: "Building a strong foundation in software architecture, web development, and collaborative project work.",
-    tags: ["Software Architecture", "Web Development", "Teamwork"],
-  },
-  {
-    date: "2024 — 2025",
-    title: "Full-stack Developer",
-    place: "Independent projects",
-    text: "Designed and shipped web app prototypes with React, Node.js, and database-backed APIs.",
-    tags: ["React", "Node.js", "REST APIs", "Databases"],
-  },
-  {
-    date: "2023 — 2024",
-    title: "Frontend Development",
-    place: "Learning & personal projects",
-    text: "Developed responsive interfaces and practiced turning product ideas into accessible web experiences.",
-    tags: ["Responsive UI", "Accessibility"],
-  },
-];
 
 const skills = [
   "React",
@@ -60,8 +36,6 @@ const Aboutme = () => {
             maintainability, and product quality. I enjoy solving complex problems, learning fast, and turning ideas
             into polished results that create measurable value.
           </p>
-
-        
         </div>
 
         <aside className="aboutme-sidebar">
