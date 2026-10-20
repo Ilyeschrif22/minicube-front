@@ -44,6 +44,87 @@
     max-width: 760px;
 }
 
+.experience-block {
+    margin-top: 64px;
+    max-width: 760px;
+}
+
+.experience-title {
+    color: var(--white);
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 10px 0 30px;
+}
+
+.experience-timeline {
+    list-style: none;
+    position: relative;
+    display: grid;
+    gap: 0;
+    padding: 0 0 0 28px;
+}
+
+.experience-timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 7px;
+    bottom: 12px;
+    width: 1px;
+    background: rgba(205, 255, 0, 0.38);
+}
+
+.experience-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 20px;
+    padding: 0 0 34px;
+    color: var(--white);
+}
+
+.experience-item:last-child {
+    padding-bottom: 0;
+}
+
+.experience-item::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 5px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    box-shadow: 0 0 16px rgba(205, 255, 0, 0.32);
+}
+
+.experience-date {
+    color: var(--primary-color);
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+.experience-item h3 {
+    font-size: 19px;
+    line-height: 1.35;
+    font-weight: 500;
+}
+
+.experience-place {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 14px;
+    margin: 4px 0 9px;
+}
+
+.experience-item div > p:last-child {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+    line-height: 1.55;
+}
+
 .aboutme-sidebar {
     padding-left: 28px;
 }
@@ -113,6 +194,24 @@
 
     .about-description {
         font-size: 20px;
+    }
+
+    .experience-block {
+        margin-top: 42px;
+    }
+
+    .experience-title {
+        font-size: 32px;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding-bottom: 26px;
+    }
+
+    .experience-date {
+        font-size: 13px;
     }
 
     .tag {

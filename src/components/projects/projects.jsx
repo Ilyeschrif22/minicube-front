@@ -3,10 +3,11 @@ import "./styles.css";
 
 const categories = [
   { key: "Web Development", label: "Web Developpement", width: "320px" },
-  { key: "Mobile Development", label: "Mobile Developpement", width: "320px" },
+  { key: "QA", label: "QA", width: "130px" },
   { key: "Cloud & Deployment", label: "Cloud & Deployment", width: "320px" },
-  { key: "Design", label: "Design", width: "180px" },
   { key: "AI", label: "AI", width: "130px" },
+  { key: "Design", label: "Design", width: "180px" },
+  { key: "Mobile Development", label: "Mobile Developpement", width: "320px" },
 ];
 
 const staticProjects = [
@@ -39,19 +40,18 @@ const staticProjects = [
     thumbnail: "/images/traveltunisia.png",
     github: "https://github.com/Ilyeschrif22/travel-tunisia-vercel",
     live: "https://traveltunisia.vercel.app/"
-
   },
   {
-  _id: "14",
-  name: "COFISAC Tunisie Industrial Packaging Website",
-  description:
-    "Website for COFISAC Tunisie, leader in polypropylene woven bags production.",
-  category: "Web Development",
-  tags: ["React","Javascript", "HTML", "CSS"],
-  thumbnail: "/images/cofisac.png",
-  github: "https://github.com/Ilyeschrif22/cofisac",
-  live: "https://cofisactunisie.vercel.app/"
-},
+    _id: "14",
+    name: "COFISAC Tunisie Industrial Packaging Website",
+    description:
+      "Website for COFISAC Tunisie, leader in polypropylene woven bags production.",
+    category: "Web Development",
+    tags: ["React", "Javascript", "HTML", "CSS"],
+    thumbnail: "/images/cofisac.png",
+    github: "https://github.com/Ilyeschrif22/cofisac",
+    live: "https://cofisactunisie.vercel.app/"
+  },
   {
     _id: "8",
     name: "LinkPro",
@@ -99,6 +99,105 @@ const staticProjects = [
     tags: ["React", "Express", "Node.js", "Railway", "Vercel"],
     thumbnail: "/images/easywallet.png",
   },
+  {
+    _id: "15",
+    name: "Nginx Deployment & HTTPS Configuration",
+    description:
+      "Production deployment setup using Nginx as a reverse proxy with DNS configuration, HTTPS, and SSL certificates through Let's Encrypt and Certbot. Includes deployment configuration for a frontend, backend, and MySQL database on Ubuntu/WSL.",
+    category: "Cloud & Deployment",
+    tags: [
+      "Nginx",
+      "Certbot",
+      "HTTPS",
+      "DNS",
+      "Ubuntu",
+      "WSL",
+      "MySQL",
+      "Reverse Proxy"
+    ],
+    thumbnail: "/images/nginx-deployment.jpg",
+    github: "https://github.com/Ilyeschrif22/react-sprinboot-nginx-starter"
+  },
+  {
+    _id: "16",
+    name: "Jenkins CI/CD Pipeline",
+    description:
+      "Complete CI/CD pipeline using Jenkins, SonarQube, Docker, DockerHub, and Kubernetes. The project automates dependency installation, code quality analysis, Docker image builds, image publishing, and Kubernetes deployment using a Jenkinsfile and Minikube.",
+    category: "Cloud & Deployment",
+    tags: [
+      "Jenkins",
+      "CI/CD",
+      "SonarQube",
+      "Docker",
+      "DockerHub",
+      "Kubernetes",
+      "Minikube",
+      "GitHub",
+      "Jenkinsfile"
+    ],
+    thumbnail: "/images/ci-cd-pipeline-jenkins-configuration.webp",
+    github: "https://github.com/Ilyeschrif22/devops-pipeline-starter"
+  },
+  {
+    _id: "17",
+    name: "Enda Tamweel Microcredit Request Platform",
+    description:
+      "Centralized microcredit request platform.",
+    category: "Web Development",
+    tags: [
+      "Google Forms API",
+      "Google Sheets API",
+      "Google Drive API",
+      "Java",
+      "Spring Boot",
+      "React",
+      "FastAPI",
+      "Python",
+      "Keycloak",
+      "MySQL",
+      "REST API",
+      "Docker"
+    ],
+    thumbnail: "/images/enda-tamweel.png",
+  },
+  {
+    _id: "18",
+    name: "CargoLink",
+    description:
+      "Freight management web platform for goods transportation (transport de marchandises), connecting shippers and carriers to manage shipments and deliveries.",
+    category: "Web Development",
+    status: "En cours",
+    tags: ["Django", "Python", "MySQL", "CSS"],
+    thumbnail: "/images/cargolink.png",
+  },
+  {
+    _id: "19",
+    name: "NutriTrace",
+    description:
+      "Food traceability web application for managing and tracking product batches, built with Laravel and MySQL.",
+    category: "Web Development",
+    status: "En cours",
+    tags: ["Laravel", "PHP", "MySQL", "Blade", "CSS"],
+    thumbnail: "/images/nutritrace.png",
+  },
+  {
+    _id: "20",
+    name: "Selenium Automated Testing",
+    description:
+      "Automated end-to-end UI test suite using Selenium WebDriver to simulate real user interactions, validate web application workflows, and detect regressions across browsers.",
+    category: "QA",
+    tags: ["Selenium", "WebDriver", "Test Automation", "Python"],
+    thumbnail: "/images/selenium.png",
+  },
+  {
+    _id: "21",
+    name: "Jira Functional Testing",
+    description:
+      "Functional testing of Jira features such as issue creation, workflows, boards, and status transitions, with documented test cases and bug reporting.",
+    category: "QA",
+    tags: ["Jira", "Functional Testing", "Test Cases", "Bug Tracking", "Agile"],
+    thumbnail: "/images/jira.webp",
+  },
 ];
 
 
@@ -111,8 +210,8 @@ const Projects = () => {
   };
 
   const filteredProjects = staticProjects.filter((project) => {
-    const matchesCategory = project.category === selectedCategory;
     const q = searchQuery.trim().toLowerCase();
+    const matchesCategory = project.category === selectedCategory;
     if (!q) return matchesCategory;
 
     const inName = project.name?.toLowerCase().includes(q);
@@ -129,23 +228,22 @@ const Projects = () => {
       </div>
 
       <div className="projects-search-bar">
-        <input
-          className="projects-search-bar-input"
-          placeholder="Search projects ...."
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-        />
+          <input
+            className="projects-search-bar-input"
+            placeholder="Search projects ...."
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+          />
         <div className="search-bar-search-icon">
           <img src="/icons/search-icon.svg" alt="search icon" />
         </div>
       </div>
 
       <div className="projects-categories">
-        {categories.slice(0, 3).map(({ key, label, width }) => (
+        {categories.slice(0, 4).map(({ key, label, width }) => (
           <div
             key={key}
-            className={`category-item ${selectedCategory === key ? "active" : ""
-              }`}
+            className={`category-item ${selectedCategory === key ? "active" : ""}`}
             style={{ width }}
             onClick={() => handleCategoryClick(key)}
           >
@@ -154,11 +252,10 @@ const Projects = () => {
         ))}
 
         <div className="both-categories">
-          {categories.slice(3).map(({ key, label, width }) => (
+          {categories.slice(4).map(({ key, label, width }) => (
             <div
               key={key}
-              className={`category-item ${selectedCategory === key ? "active" : ""
-                }`}
+              className={`category-item ${selectedCategory === key ? "active" : ""}`}
               style={{ width }}
               onClick={() => handleCategoryClick(key)}
             >
@@ -181,8 +278,13 @@ const Projects = () => {
               </div>
 
               <div className="card-content">
-                <div className="card-category">
-                  {project.category || "Other"}
+                <div className="card-meta">
+                  <div className="card-category">
+                    {project.category || "Other"}
+                  </div>
+                  {project.status && (
+                    <div className="card-status">{project.status}</div>
+                  )}
                 </div>
 
                 <h1 className="card-title">{project.name}</h1>

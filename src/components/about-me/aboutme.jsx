@@ -1,6 +1,46 @@
 import React from "react";
 import "./styles.css";
 
+const experiences = [
+  {
+    date: "2025 — Present",
+    current: true,
+    title: "Software Engineering Student",
+    place: "Esprit Tunis · Tunis",
+    text: "Building a strong foundation in software architecture, web development, and collaborative project work.",
+    tags: ["Software Architecture", "Web Development", "Teamwork"],
+  },
+  {
+    date: "2024 — 2025",
+    title: "Full-stack Developer",
+    place: "Independent projects",
+    text: "Designed and shipped web app prototypes with React, Node.js, and database-backed APIs.",
+    tags: ["React", "Node.js", "REST APIs", "Databases"],
+  },
+  {
+    date: "2023 — 2024",
+    title: "Frontend Development",
+    place: "Learning & personal projects",
+    text: "Developed responsive interfaces and practiced turning product ideas into accessible web experiences.",
+    tags: ["Responsive UI", "Accessibility"],
+  },
+];
+
+const skills = [
+  "React",
+  "TypeScript",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "Spring Boot",
+  "Express.js",
+  "Node.js",
+  "MongoDB",
+  "MySQL",
+  "Java",
+  "Python",
+];
+
 const Aboutme = () => {
   return (
     <section className="about-me-section">
@@ -20,23 +60,18 @@ const Aboutme = () => {
             maintainability, and product quality. I enjoy solving complex problems, learning fast, and turning ideas
             into polished results that create measurable value.
           </p>
+
+        
         </div>
 
         <aside className="aboutme-sidebar">
           <h2 className="skills-title">Core stack</h2>
           <div className="skills-tags">
-            <span className="tag">React</span>
-            <span className="tag">TypeScript</span>
-            <span className="tag">JavaScript</span>
-            <span className="tag">HTML</span>
-            <span className="tag">CSS</span>
-            <span className="tag">Spring Boot</span>
-            <span className="tag">Express.js</span>
-            <span className="tag">Node.js</span>
-            <span className="tag">MongoDB</span>
-            <span className="tag">MySQL</span>
-            <span className="tag">Java</span>
-            <span className="tag">Python</span>
+            {skills.map((skill) => (
+              <span className="tag" key={skill}>
+                {skill}
+              </span>
+            ))}
           </div>
         </aside>
       </div>
