@@ -11,15 +11,16 @@ const categories = [
 ];
 
 const staticProjects = [
-  {
-    _id: "1",
-    name: "Distributed Architecture Platform",
-    description:
-      "Microservices-based distributed system built with Spring Boot and secured using Keycloak for authentication and authorization.",
-    category: "Web Development",
-    tags: ["Spring Boot", "Microservices", "Keycloak", "Docker"],
-    thumbnail: "/images/springboot-microservices.png",
-  },
+{
+  _id: "20",
+  name: "Job track",
+  description:
+    "Web application to track job applications and follow up with companies and recruiters. Developed with Angular 21 and .NET 10.",
+  category: "Web Development",
+  status: "En cours",
+  tags: ["Angular 21", "TypeScript", ".NET 10", "ASP.NET Core", "C#", "MySQL"],
+  thumbnail: "/images/job-track.png",
+},
   {
     _id: "2",
     name: "MERN Authentication System",
@@ -51,6 +52,15 @@ const staticProjects = [
     thumbnail: "/images/cofisac.png",
     github: "https://github.com/Ilyeschrif22/cofisac",
     live: "https://cofisactunisie.vercel.app/"
+  },
+    {
+    _id: "1",
+    name: "Distributed Architecture Platform",
+    description:
+      "Microservices-based distributed system built with Spring Boot and secured using Keycloak for authentication and authorization.",
+    category: "Web Development",
+    tags: ["Spring Boot", "Microservices", "Keycloak", "Docker"],
+    thumbnail: "/images/springboot-microservices.png",
   },
   {
     _id: "8",
@@ -159,26 +169,6 @@ const staticProjects = [
       "Docker"
     ],
     thumbnail: "/images/enda-tamweel.png",
-  },
-  {
-    _id: "18",
-    name: "CargoLink",
-    description:
-      "Freight management web platform for goods transportation (transport de marchandises), connecting shippers and carriers to manage shipments and deliveries.",
-    category: "Web Development",
-    status: "En cours",
-    tags: ["Django", "Python", "MySQL", "CSS"],
-    thumbnail: "/images/cargolink.png",
-  },
-  {
-    _id: "19",
-    name: "NutriTrace",
-    description:
-      "Food traceability web application for managing and tracking product batches, built with Laravel and MySQL.",
-    category: "Web Development",
-    status: "En cours",
-    tags: ["Laravel", "PHP", "MySQL", "Blade", "CSS"],
-    thumbnail: "/images/nutritrace.png",
   },
   {
     _id: "20",
