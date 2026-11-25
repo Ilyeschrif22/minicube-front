@@ -39,8 +39,7 @@ const staticProjects = [
     category: "Web Development",
     tags: ["React", "JavaScript", "CSS"],
     thumbnail: "/images/traveltunisia.png",
-    github: "https://github.com/Ilyeschrif22/travel-tunisia-vercel",
-    live: "https://traveltunisia.vercel.app/"
+    live: "https://travel-tunisia-vercel-nfnc.vercel.app/",
   },
   {
     _id: "14",
