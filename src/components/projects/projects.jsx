@@ -41,6 +41,7 @@ const staticProjects = [
     category: "Web Development",
     tags: ["React", ".NET 10", "MySQL"],
     thumbnail: "/images/salati.png",
+    github: "https://github.com/Ilyeschrif22/salati-prayer-tracker.git",
     live: "https://salati-prayer.vercel.app/",
   },
   {
