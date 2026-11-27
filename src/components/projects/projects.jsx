@@ -12,24 +12,36 @@ const categories = [
 
 const staticProjects = [
 {
-  _id: "20",
-  name: "Job track",
-  description:
-    "Web application to track job applications and follow up with companies and recruiters. Developed with Angular 21 and .NET 10.",
-  category: "Web Development",
-  status: "En cours",
-  tags: ["Angular 21", "TypeScript", ".NET 10", "ASP.NET Core", "C#", "MySQL"],
-  thumbnail: "/images/job-track.png",
-},
-  {
-    _id: "2",
-    name: "MERN Authentication System",
+    _id: "17",
+    name: "Enda Tamweel Microcredit Request Platform",
     description:
-      "Full-stack authentication system built with the MERN stack.",
+      "Centralized microcredit request platform.",
     category: "Web Development",
-    tags: ["MongoDB", "Express", "React", "Node.js", "JWT", "Google OAuth", "bcrypt"],
-    thumbnail: "/images/mern-auth.png",
-    github: "https://github.com/Ilyeschrif22/mern-auth-system",
+    tags: [
+      "Google Forms API",
+      "Google Sheets API",
+      "Google Drive API",
+      "Java",
+      "Spring Boot",
+      "React",
+      "FastAPI",
+      "Python",
+      "Keycloak",
+      "MySQL",
+      "REST API",
+      "Docker"
+    ],
+    thumbnail: "/images/enda-tamweel.png",
+  },
+  {
+    _id: "21",
+    name: "Salati Tracker",
+    description:
+      "Prayer tracking app for organizing daily prayers and monitoring consistency, built with React, .NET 10, and MySQL.",
+    category: "Web Development",
+    tags: ["React", ".NET 10", "MySQL"],
+    thumbnail: "/images/salati.png",
+    live: "https://salati-prayer.vercel.app/",
   },
   {
     _id: "7",
@@ -52,6 +64,16 @@ const staticProjects = [
     github: "https://github.com/Ilyeschrif22/cofisac",
     live: "https://cofisactunisie.vercel.app/"
   },
+  {
+    _id: "2",
+    name: "MERN Authentication System",
+    description:
+      "Full-stack authentication system built with the MERN stack.",
+    category: "Web Development",
+    tags: ["MongoDB", "Express", "React", "Node.js", "JWT", "Google OAuth", "bcrypt"],
+    thumbnail: "/images/mern-auth.png",
+    github: "https://github.com/Ilyeschrif22/mern-auth-system",
+  },
     {
     _id: "1",
     name: "Distributed Architecture Platform",
@@ -60,17 +82,6 @@ const staticProjects = [
     category: "Web Development",
     tags: ["Spring Boot", "Microservices", "Keycloak", "Docker"],
     thumbnail: "/images/springboot-microservices.png",
-  },
-  {
-    _id: "8",
-    name: "LinkPro",
-    description:
-      "Professional landing page built with HTML and Tailwind CSS focused on clean design and performance.",
-    category: "Web Development",
-    tags: ["HTML", "Tailwind CSS"],
-    thumbnail: "/images/Linkpro.png",
-    github: "https://github.com/Ilyeschrif22/linkpro",
-    live: "https://linkpro-puce.vercel.app/index.html"
   },
   {
     _id: "10",
@@ -148,26 +159,14 @@ const staticProjects = [
     github: "https://github.com/Ilyeschrif22/devops-pipeline-starter"
   },
   {
-    _id: "17",
-    name: "Enda Tamweel Microcredit Request Platform",
+    _id: "20",
+    name: "Job track",
     description:
-      "Centralized microcredit request platform.",
+      "Web application to track job applications and follow up with companies and recruiters. Developed with Angular 21 and .NET 10.",
     category: "Web Development",
-    tags: [
-      "Google Forms API",
-      "Google Sheets API",
-      "Google Drive API",
-      "Java",
-      "Spring Boot",
-      "React",
-      "FastAPI",
-      "Python",
-      "Keycloak",
-      "MySQL",
-      "REST API",
-      "Docker"
-    ],
-    thumbnail: "/images/enda-tamweel.png",
+    status: "En cours",
+    tags: ["Angular 21", "TypeScript", ".NET 10", "ASP.NET Core", "C#", "MySQL"],
+    thumbnail: "/images/job-track.png",
   },
   {
     _id: "20",
