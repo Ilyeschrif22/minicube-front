@@ -2,12 +2,12 @@ import React, { useState } from "react";
 import "./styles.css";
 
 const categories = [
-  { key: "Web Development", label: "Web Developpement", width: "320px" },
-  { key: "QA", label: "QA", width: "130px" },
-  { key: "Cloud & Deployment", label: "Cloud & Deployment", width: "320px" },
-  { key: "AI", label: "AI", width: "130px" },
-  { key: "Design", label: "Design", width: "180px" },
-  { key: "Mobile Development", label: "Mobile Developpement", width: "320px" },
+  { key: "Web Development", label: "Web Development", minWidth: "240px" },
+  { key: "QA", label: "QA", minWidth: "80px" },
+  { key: "Cloud & Deployment", label: "Cloud & Deployment", minWidth: "240px" },
+  { key: "AI", label: "AI", minWidth: "80px" },
+  { key: "Design", label: "Design", minWidth: "150px" },
+  { key: "Mobile Development", label: "Mobile Development", minWidth: "240px" },
 ];
 
 const staticProjects = [
@@ -229,11 +229,11 @@ const Projects = () => {
       </div>
 
       <div className="projects-categories">
-        {categories.slice(0, 4).map(({ key, label, width }) => (
+        {categories.slice(0, 4).map(({ key, label, minWidth }) => (
           <div
             key={key}
             className={`category-item ${selectedCategory === key ? "active" : ""}`}
-            style={{ width }}
+            style={{ minWidth }}
             onClick={() => handleCategoryClick(key)}
           >
             {label}
@@ -241,11 +241,11 @@ const Projects = () => {
         ))}
 
         <div className="both-categories">
-          {categories.slice(4).map(({ key, label, width }) => (
+          {categories.slice(4).map(({ key, label, minWidth }) => (
             <div
               key={key}
               className={`category-item ${selectedCategory === key ? "active" : ""}`}
-              style={{ width }}
+              style={{ minWidth }}
               onClick={() => handleCategoryClick(key)}
             >
               {label}
